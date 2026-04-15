@@ -1,0 +1,21 @@
+# Core Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Geospatial & Earth Engine
+earthengine-api>=0.1.370
+rasterio>=1.3.0
+pyproj>=3.6.0
+
+# Machine Learning (Supervised & Unsupervised)
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+umap-learn>=0.5.5
+
+# Hyperparameter Tuning
+optuna>=3.4.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.13.0
